@@ -58,7 +58,7 @@ export const mockPins: Pin[] = [
     {
         id: "8",
         title: "Street Style 2024",
-        imageUrl: "https://images.unsplash.com/photo-1529139574466-a302d27f60d0?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80",
         category: "Fashion",
         affiliateUrl: "https://amazon.com",
         author: "UrbanStyle",
@@ -67,7 +67,7 @@ export const mockPins: Pin[] = [
     {
         id: "9",
         title: "Gold Necklace",
-        imageUrl: "https://images.unsplash.com/photo-1599643478518-17488fbbcd75?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&q=80",
         category: "Jewelry",
         affiliateUrl: "https://amazon.com",
         author: "JewelQueen",
